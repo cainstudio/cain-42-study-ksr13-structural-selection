@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr13-structural-selection-2026-12-02": {
+   "seal_label": "OMEGA-000001606",
+   "seal_number": 1606,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "1f3f01d881a6567ce3f57c56876e0303ed231012051a87e3a93bb5e21bb15f89",
+   "verifier": "verify_ksr13_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_c8a84cfc065a48d2bb39334f",
+   "sealed_at": "2026-12-01T21:48:43Z",
+   "bundle": "https://clawx.click/evidence/ksr13-structural-selection-2026-12-02/"
+  }
+ }
+}

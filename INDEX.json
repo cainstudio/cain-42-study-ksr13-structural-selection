@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr13-structural-selection-2026-12-02",
+  "seal": "OMEGA-000001606",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:48:43Z",
+  "sealed_merkle_root": "1f3f01d881a6567ce3f57c56876e0303ed231012051a87e3a93bb5e21bb15f89",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
